@@ -112,7 +112,7 @@ const entries = [
       "They couldn't move the metric. I built a causal inference agent to test every hypothesis.",
     stats: [
       { value: "50+", label: "hypotheses tested" },
-      { value: "Minutes", label: "per hypothesis, down from a week" },
+      { value: ">7x", label: "hypothesis-to-effect improvement" },
       { value: "Sales plays", label: "reprioritized by region and company size" },
     ],
     visual: <CausalTree variant="card" />,
@@ -226,7 +226,7 @@ export default function Home() {
                           </dt>
                           {/* text-xl below `sm`: a third of a phone-width
                               card is about 76px, and word-valued stats
-                              ("Minutes", "Sales plays") overflow it at
+                              ("Sales plays", "Full trace") overflow it at
                               text-2xl. */}
                           <dd className="order-1 m-0 text-xl font-medium tracking-tight text-zinc-900 sm:text-3xl">
                             {s.value}
