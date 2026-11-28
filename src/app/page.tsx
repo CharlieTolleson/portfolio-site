@@ -13,14 +13,14 @@ import EvalDashboard from "@/components/EvalDashboard";
 /**
  * Built entries, in display order. Each renders as a card on the home page.
  *
- * Ordered for an AI-literate reader, not by date: the Meta agent work first
- * (evals, then the org-wide standards), then Charlie's own agent systems
- * (Hyperion, then the product he is building now), then the measurement work
- * that agents wrap, then the pre-LLM IBM work. The evals entry leads because
- * leading evals for production-bound agents is the most hireable credential on
- * the site. Keeping the two bar-chart thumbnails (AnswerSpread,
- * DecompWaterfall) apart also gives the stack some visual rhythm. The stealth
- * entry never leads: it answers "what now?", but it can't show the product.
+ * Ordered for an AI-literate reader, not by date: the stealth product first,
+ * because it is what Charlie is doing now (Charlie, 2026-11-28), then the Meta
+ * agent work (evals, then the org-wide standards), then Hyperion, then the
+ * measurement work that agents wrap, then the pre-LLM IBM work. The evals entry
+ * is the first card with shown work, since leading evals for production-bound
+ * agents is the most hireable credential on the site. Keeping the two
+ * bar-chart thumbnails (AnswerSpread, DecompWaterfall) apart also gives the
+ * stack some visual rhythm.
  *
  * Titles are written to invite rather than to classify, so `blurb` is where the
  * method keyword lives ("multi-agent orchestrator", "causal inference",
@@ -50,6 +50,18 @@ import EvalDashboard from "@/components/EvalDashboard";
  * so they stay off the site (2026-10-19).
  */
 const entries = [
+  {
+    href: "/work/building-in-stealth",
+    date: "In development",
+    title: "Building in Stealth",
+    role: "Founder",
+    blurb:
+      "My own AI product, for an industry most software has passed by. Ask me for a private walkthrough.",
+    // No stats: the entry gives no details about the product, and numbers on
+    // the card would promise a kind of evidence the page deliberately withholds.
+    stats: [],
+    visual: <StealthBrief />,
+  },
   {
     href: "/work/launch-bar",
     date: "2026",
@@ -91,18 +103,6 @@ const entries = [
       { value: "Full trace", label: "of every step, for deep diagnostics" },
     ],
     visual: <WorkflowGraph variant="card" />,
-  },
-  {
-    href: "/work/building-in-stealth",
-    date: "In development",
-    title: "Building in Stealth",
-    role: "Founder",
-    blurb:
-      "My own AI product, for an industry most software has passed by. Ask me for a private walkthrough.",
-    // No stats: the entry gives no details about the product, and numbers on
-    // the card would promise a kind of evidence the page deliberately withholds.
-    stats: [],
-    visual: <StealthBrief />,
   },
   {
     href: "/work/causal-inference",
@@ -171,9 +171,11 @@ export default function Home() {
           {/* Availability, then background: one pair, so it sits tighter than
               the gap-6 between the hero's other blocks. The first line is a
               plain availability statement (2026-10-12); it replaced a call to
-              connect with an email button, and the header carries contact. */}
+              connect with an email button, and the header carries contact. It
+              leads with "Building" to match the stealth card at the top of
+              the stack (Charlie, 2026-11-28). */}
           <div className="flex flex-col gap-3 text-xl text-zinc-600">
-            <p>Currently freelancing and open to new roles</p>
+            <p>Building and open to working on interesting projects</p>
             <p>Previously a senior data scientist at @Meta, @Amazon, and @IBM</p>
           </div>
         </motion.div>

@@ -151,7 +151,7 @@ export default function AboutPage() {
           </p>
           <p className="text-xl leading-relaxed text-zinc-700">
             Lately, I&apos;ve been ideating, prototyping, and working toward
-            launch on several projects, having fun with AI along the way.
+            launch on several projects.
             Previously, I spent eight
             years at Meta, Amazon, and IBM working in just about every corner of
             data science: production ML, metrics and forecasting, and agentic
@@ -208,9 +208,12 @@ export default function AboutPage() {
         </section>
 
         <section className="flex max-w-3xl flex-col gap-5 border-t border-zinc-200 pt-10">
+          {/* Matches the home hero's availability line (Charlie,
+              2026-11-28): building, and open to interesting projects, rather
+              than a job-search pitch. */}
           <p className="text-xl leading-relaxed text-zinc-700">
-            Open to full-time AI and data science roles, and select freelance
-            projects. If you&apos;re building something, say hi.
+            Building and open to working on interesting projects. If
+            you&apos;re building something, say hi.
           </p>
           {/* The closing line asks people to reach out, so the ways to do it
               sit right under it rather than only up in the header. */}
