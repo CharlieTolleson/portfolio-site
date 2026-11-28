@@ -65,7 +65,14 @@ const WORK: { org: string; line: ReactNode }[] = [
         <Link href="/work/building-in-stealth" className={LINK}>
           one in stealth
         </Link>
-        . Happy to walk you through it privately.
+        . Happy to walk you through it privately. Also co-founded Tastest, a
+        free snack discovery subscription box; we piloted it with a cracker
+        brand and about 30 subscribers, then wound it down when the pilot
+        showed small brands couldn&apos;t afford to keep it free for
+        subscribers.
+        {/* Tastest wording follows the Entrepreneurial resume bullet
+            (Charlie, 2026-11-28): it ends on the decision to stop. The
+            brand stays unnamed, as on the resume. */}
       </>
     ),
   },
