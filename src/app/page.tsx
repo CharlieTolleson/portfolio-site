@@ -43,10 +43,11 @@ import EvalDashboard from "@/components/EvalDashboard";
  * quote now lives on the evals card (2026-10-07).
  * Outcome stats replace scope stats wherever
  * Charlie has an outcome to quote (2026-10-06): sales plays changed by the
- * causal work, reports replaced and time saved by the decomposition agent, and
+ * causal work, self-serve and exact answers from the decomposition agent, and
  * specs written under the agent-ready framework. The Amazon stat quotes the
  * weekly cadence of explained headwinds rather than goal attainment or basis
- * points (2026-10-15).
+ * points (2026-10-15). The Meta report and time-saved counts were estimates,
+ * so they stay off the site (2026-10-19).
  */
 const entries = [
   {
@@ -125,9 +126,9 @@ const entries = [
     blurb:
       "Don't know what happened? I built a one-stop-shop framework+agent to tell you.",
     stats: [
-      { value: "Weekly", label: "headwinds traced to exact causes at Amazon" },
-      { value: "~30", label: "reports the agent replaced at Meta" },
-      { value: "~30 weeks", label: "of data science time saved" },
+      { value: "Weekly", label: "headwinds explained at Amazon" },
+      { value: "Self-serve", label: "root-cause answers at Meta" },
+      { value: "Exact", label: "contributions that sum to the total" },
     ],
     visual: <DecompWaterfall variant="card" />,
   },
